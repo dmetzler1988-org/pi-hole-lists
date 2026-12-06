@@ -1,6 +1,6 @@
 # Pi-hole blocklists
 
-Deduplicated and cleaned blocklists, split alphabetically. 10,300,536 entries, built 29 November 2026.
+Deduplicated and cleaned blocklists, split alphabetically. 10,313,874 entries, built 6 December 2026.
 
 Generated automatically. Edits here are overwritten by the next build.
 
@@ -11,34 +11,34 @@ Each file is a separate adlist, so Pi-hole only re-downloads the ones that chang
 
 | List | Entries | URL |
 | --- | ---: | --- |
-| 0-9 | 467,943 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/0-9.txt |
-| a | 829,042 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/a.txt |
-| b | 653,139 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/b.txt |
-| c | 708,845 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/c.txt |
-| d | 388,806 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/d.txt |
-| e | 324,238 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/e.txt |
-| f | 451,143 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/f.txt |
-| g | 350,713 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/g.txt |
-| h | 380,891 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/h.txt |
-| i | 231,068 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/i.txt |
-| j | 172,063 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/j.txt |
-| k | 175,149 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/k.txt |
-| l | 332,716 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/l.txt |
-| m | 564,292 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/m.txt |
-| n | 276,986 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/n.txt |
-| o | 194,815 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/o.txt |
+| 0-9 | 469,680 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/0-9.txt |
+| a | 830,577 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/a.txt |
+| b | 653,596 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/b.txt |
+| c | 709,363 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/c.txt |
+| d | 389,614 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/d.txt |
+| e | 324,533 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/e.txt |
+| f | 451,482 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/f.txt |
+| g | 350,973 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/g.txt |
+| h | 381,066 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/h.txt |
+| i | 231,273 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/i.txt |
+| j | 172,165 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/j.txt |
+| k | 175,380 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/k.txt |
+| l | 332,998 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/l.txt |
+| m | 564,776 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/m.txt |
+| n | 277,197 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/n.txt |
+| o | 195,217 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/o.txt |
 | other | 0 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/other.txt |
-| p | 584,091 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/p.txt |
-| q | 60,812 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/q.txt |
-| r | 246,308 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/r.txt |
-| s | 935,567 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/s.txt |
-| t | 493,932 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/t.txt |
-| u | 141,937 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/u.txt |
-| v | 214,582 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/v.txt |
-| w | 759,099 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/w.txt |
-| x | 172,090 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/x.txt |
-| y | 103,930 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/y.txt |
-| z | 86,339 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/z.txt |
+| p | 584,680 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/p.txt |
+| q | 60,880 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/q.txt |
+| r | 246,593 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/r.txt |
+| s | 936,164 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/s.txt |
+| t | 494,461 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/t.txt |
+| u | 142,084 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/u.txt |
+| v | 215,009 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/v.txt |
+| w | 761,550 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/w.txt |
+| x | 172,203 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/x.txt |
+| y | 103,977 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/y.txt |
+| z | 86,383 | https://raw.githubusercontent.com/dmetzler1988-org/pi-hole-lists/main/z.txt |
 
 ## What is in them
 
